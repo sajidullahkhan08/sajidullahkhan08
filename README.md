@@ -143,7 +143,7 @@ Full-stack atlas of about 765 historical figures with a 3D globe and 2D map, tim
 <tr>
 <td valign="top" width="50%">
 
-**Kalam & Sophia: Philosophy & Theology Publication Platform**
+**[Kalam & Sophia: Philosophy & Theology Publication Platform](https://github.com/sajidullahkhan08/philosophy-theology-platform.git)**
 
 Academic publishing platform with a public reading site and an authoring studio: citation engine (APA, Chicago, Harvard, BibTeX), KaTeX math, reading mode, and PostgreSQL Row Level Security with security-definer functions.
 
